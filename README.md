@@ -28,18 +28,21 @@ CyberSecurity_Lab
 │   ├── commands.txt
 │   ├── notes.txt
 │   └── report.txt
-└── Reports
-    ├── commands.txt
-    ├── cybersecurity_report.txt
-    ├── ethical_hacking_report.txt
-    ├── linux_commands.txt
-    ├── networking_notes.txt
-    ├── notes.txt
-    └── report.txt
+├── Reports
+│   ├── commands.txt
+│   ├── cybersecurity_report.txt
+│   ├── ethical_hacking_report.txt
+│   ├── linux_commands.txt
+│   ├── networking_notes.txt
+│   ├── notes.txt
+│   └── report.txt
+└── LinuxTask01_Final_Submission_v2.html
 ```
 
 ### 📝 Contents
 Each directory contains relevant notes, command summaries, and individual lab reports that were generated and manipulated during the Linux file management exercises.
+
+The final compiled submission file (**LinuxTask01_Final_Submission_v2.html**) is also included in the main directory.
 
 ---
 *Completed by: Abinson Babu*
