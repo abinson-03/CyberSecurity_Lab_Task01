@@ -1,0 +1,59 @@
+===========================================
+       ETHICAL HACKING - NOTES
+===========================================
+
+Topic: Introduction to Ethical Hacking
+
+1. What is Ethical Hacking?
+   - Authorized practice of bypassing system security
+     to identify vulnerabilities
+   - Also called Penetration Testing or White Hat Hacking
+   - Legal and performed with written permission
+   - Goal: Find and fix vulnerabilities before attackers do
+
+2. Phases of Ethical Hacking
+   Phase 1: Reconnaissance (Information Gathering)
+     - Passive: OSINT, Google dorking, WHOIS lookup
+     - Active: Port scanning, network mapping
+   
+   Phase 2: Scanning
+     - Network scanning with Nmap
+     - Vulnerability scanning with Nessus/OpenVAS
+     - Web application scanning with Nikto
+   
+   Phase 3: Gaining Access (Exploitation)
+     - Exploiting vulnerabilities found
+     - Using tools like Metasploit
+     - Password cracking, privilege escalation
+   
+   Phase 4: Maintaining Access
+     - Installing backdoors
+     - Creating persistent connections
+     - Covering tracks
+   
+   Phase 5: Reporting
+     - Documenting all findings
+     - Risk assessment and recommendations
+     - Executive summary for management
+
+3. Types of Hackers
+   - White Hat: Ethical hackers (authorized testing)
+   - Black Hat: Malicious hackers (unauthorized access)
+   - Grey Hat: Mix of both (no malicious intent but unauthorized)
+   - Script Kiddies: Use pre-made tools without understanding
+   - Hacktivists: Hack for political/social causes
+
+4. Important Certifications
+   - CEH (Certified Ethical Hacker)
+   - OSCP (Offensive Security Certified Professional)
+   - CompTIA Security+
+   - CISSP (Certified Information Systems Security Professional)
+
+5. Legal Considerations
+   - Always obtain written authorization
+   - Define scope of testing
+   - Follow responsible disclosure
+   - Comply with local laws (IT Act 2000 in India)
+
+Date: June 2026
+Author: Abinson Babu

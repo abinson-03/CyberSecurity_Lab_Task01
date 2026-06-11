@@ -1,0 +1,45 @@
+===========================================
+      LINUX - COMMANDS REFERENCE
+===========================================
+
+--- FILE & DIRECTORY COMMANDS ---
+
+1. ls          - List directory contents
+   ls -l       - Long format listing
+   ls -la      - Include hidden files
+
+2. cd          - Change directory
+   cd ~        - Go to home directory
+   cd ..       - Go up one level
+
+3. pwd         - Print working directory
+4. mkdir       - Create directory
+5. rmdir       - Remove empty directory
+
+6. rm          - Remove files
+   rm -rf      - Force remove without confirmation
+
+7. cp          - Copy files
+8. mv          - Move or rename files
+9. touch       - Create empty file
+
+10. cat        - Display file contents
+11. head       - Show first 10 lines
+12. tail       - Show last 10 lines
+13. find       - Search for files
+14. grep       - Search text in files
+15. chmod      - Change file permissions
+16. chown      - Change file ownership
+
+--- SYSTEM COMMANDS ---
+
+17. uname -a   - System information
+18. whoami     - Current username
+19. date       - Current date/time
+20. df -h      - Disk space usage
+21. free -h    - Memory usage
+22. top        - Process monitor
+23. history    - Command history
+24. clear      - Clear terminal
+
+Date: June 2026

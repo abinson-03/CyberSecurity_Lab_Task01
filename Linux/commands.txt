@@ -1,0 +1,73 @@
+===========================================
+      LINUX - COMMANDS REFERENCE
+===========================================
+
+--- FILE & DIRECTORY COMMANDS ---
+
+1. ls          - List directory contents
+   ls -l       - Long format listing
+   ls -la      - Include hidden files
+   ls -lh      - Human-readable file sizes
+
+2. cd          - Change directory
+   cd ~        - Go to home directory
+   cd ..       - Go up one level
+   cd /path    - Go to specific path
+
+3. pwd         - Print working directory
+
+4. mkdir       - Create directory
+   mkdir -p    - Create parent directories
+
+5. rmdir       - Remove empty directory
+
+6. rm          - Remove files
+   rm -r       - Remove directory recursively
+   rm -rf      - Force remove without confirmation
+
+7. cp          - Copy files
+   cp -r       - Copy directories recursively
+   cp file1 file2 - Copy file1 to file2
+
+8. mv          - Move or rename files
+   mv old new  - Rename file
+   mv file dir - Move file to directory
+
+9. touch       - Create empty file or update timestamp
+
+10. cat        - Display file contents
+    cat file   - Show entire file
+
+11. head       - Show first 10 lines
+    head -n 20 - Show first 20 lines
+
+12. tail       - Show last 10 lines
+    tail -f    - Follow file in real-time
+
+13. find       - Search for files
+    find / -name "*.txt"  - Find all .txt files
+
+14. grep       - Search text in files
+    grep "word" file.txt
+    grep -r "word" /path  - Recursive search
+
+15. chmod      - Change file permissions
+    chmod 755 file
+    chmod +x script.sh
+
+16. chown      - Change file ownership
+    chown user:group file
+
+--- SYSTEM COMMANDS ---
+
+17. uname -a   - System information
+18. whoami     - Current username
+19. date       - Current date/time
+20. df -h      - Disk space usage
+21. free -h    - Memory usage
+22. top        - Process monitor
+23. history    - Command history
+24. clear      - Clear terminal
+25. man cmd    - Manual for command
+
+Date: June 2026

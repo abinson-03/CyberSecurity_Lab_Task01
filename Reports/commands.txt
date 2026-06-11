@@ -1,0 +1,37 @@
+===========================================
+      REPORTS - ALL COMMANDS SUMMARY
+===========================================
+
+CONSOLIDATED COMMAND REFERENCE
+
+--- LINUX BASICS ---
+pwd, ls, cd, mkdir, rmdir, touch, cat, cp, mv, rm
+head, tail, find, grep, chmod, chown, man, history
+uname, whoami, date, df, free, top, clear, sudo
+
+--- NETWORKING ---
+ifconfig, ip addr, ping, traceroute, netstat, ss
+nmap, dig, nslookup, curl, wget, arp, route, tcpdump
+
+--- CYBERSECURITY ---
+iptables, ufw, openssl, hashcat, john, fail2ban
+snort, aide, rkhunter, chkrootkit, lynis
+
+--- ETHICAL HACKING ---
+nmap, nikto, metasploit (msfconsole), hydra, sqlmap
+burpsuite, wireshark, aircrack-ng, theHarvester
+gobuster, dirb, enum4linux, searchsploit
+
+--- FILE OPERATIONS SUMMARY ---
+touch file.txt          - Create file
+echo "text" > file      - Write to file
+cat file.txt            - Read file
+cp src dest             - Copy file
+mv src dest             - Move/rename file
+rm file.txt             - Delete file
+mkdir dirname           - Create directory
+tree                    - Display structure
+
+Total unique commands covered: 50+
+
+Date: June 2026

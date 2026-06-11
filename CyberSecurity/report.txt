@@ -1,0 +1,48 @@
+===========================================
+      CYBERSECURITY - LAB REPORT
+===========================================
+
+Lab Title: CyberSecurity Fundamentals Lab
+Date: June 2026
+Student: Abinson Babu
+
+Objective:
+To understand core cybersecurity concepts including
+the CIA triad, common attacks, and security tools.
+
+Exercises Performed:
+
+1. CIA Triad Analysis
+   - Studied Confidentiality, Integrity, Availability
+   - Identified real-world examples of each principle
+   - Discussed how breaches affect each component
+
+2. Firewall Configuration
+   - Viewed current iptables rules with iptables -L
+   - Configured rules to allow SSH (port 22)
+   - Configured rules to block unused ports
+   - Tested firewall rules with nmap scan
+
+3. Encryption Exercise
+   - Used openssl to encrypt a file with AES-256
+   - Generated MD5 and SHA-256 hashes of files
+   - Compared hash values before and after modification
+   - Understood how hashing verifies integrity
+
+4. Network Traffic Analysis
+   - Captured packets using tcpdump on eth0
+   - Analyzed HTTP traffic on port 80
+   - Identified source/destination IP addresses
+   - Saved capture to .pcap file for analysis
+
+5. Log Analysis
+   - Reviewed /var/log/auth.log for failed logins
+   - Identified suspicious login attempts
+   - Used grep to filter relevant log entries
+
+Conclusion:
+Successfully completed cybersecurity fundamentals lab.
+Gained practical experience with security tools,
+encryption, firewall configuration, and log analysis.
+
+===========================================

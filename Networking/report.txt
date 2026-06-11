@@ -1,0 +1,46 @@
+===========================================
+        NETWORKING - LAB REPORT
+===========================================
+
+Lab Title: Basic Networking Exercises
+Date: June 2026
+Student: Abinson Babu
+
+Objective:
+To understand and practice basic networking commands
+and concepts in a Linux environment.
+
+Exercises Performed:
+
+1. Checked network configuration using ifconfig
+   - Identified IP address: 192.168.1.x
+   - Identified MAC address of eth0 interface
+   - Noted subnet mask: 255.255.255.0
+
+2. Tested connectivity using ping
+   - Pinged localhost (127.0.0.1) - SUCCESS
+   - Pinged default gateway - SUCCESS
+   - Pinged google.com - SUCCESS
+   - Observed round-trip time (RTT) values
+
+3. Traced route to external server
+   - Used traceroute to google.com
+   - Identified number of hops: ~12 hops
+   - Noted intermediate routers
+
+4. Checked open ports using netstat
+   - Listed all listening TCP ports
+   - Identified SSH on port 22
+   - Identified HTTP on port 80 (if web server running)
+
+5. Performed network scan using nmap
+   - Scanned local network 192.168.1.0/24
+   - Discovered active hosts on the network
+   - Identified open ports on target machines
+
+Conclusion:
+Successfully completed all networking exercises.
+Gained practical understanding of network diagnostics
+and troubleshooting commands in Linux.
+
+===========================================

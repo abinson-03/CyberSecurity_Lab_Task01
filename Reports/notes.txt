@@ -1,0 +1,40 @@
+===========================================
+         REPORTS - GENERAL NOTES
+===========================================
+
+CyberSecurity Lab - General Observations
+
+This lab covered four major domains of cybersecurity:
+
+1. Networking
+   - Understanding how networks work is the foundation
+     of cybersecurity
+   - Key concepts: OSI model, TCP/IP, IP addressing
+   - Essential tools: ping, traceroute, nmap, wireshark
+
+2. Linux
+   - Linux is the preferred OS for security professionals
+   - Command-line proficiency is essential
+   - Key skills: navigation, file management, permissions
+   - Most security tools run natively on Linux
+
+3. CyberSecurity
+   - The CIA triad is the core of information security
+   - Defense involves firewalls, IDS/IPS, encryption
+   - Understanding attacks helps build better defenses
+   - Continuous monitoring and patching are critical
+
+4. Ethical Hacking
+   - Follows a structured methodology (5 phases)
+   - Must always be authorized and documented
+   - Combines technical skills with reporting ability
+   - Certifications like CEH and OSCP validate skills
+
+Key Takeaways:
+- Always stay updated with latest vulnerabilities
+- Practice in controlled lab environments only
+- Documentation is as important as technical skills
+- Ethics and legality must guide all activities
+
+Date: June 2026
+Author: Abinson Babu

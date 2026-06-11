@@ -1,0 +1,58 @@
+===========================================
+     NETWORKING - COMMANDS REFERENCE
+===========================================
+
+1. ifconfig / ip addr
+   - Display network interface configuration
+   - Usage: ifconfig
+   - Usage: ip addr show
+   - Shows IP address, MAC address, subnet mask
+
+2. ping
+   - Test connectivity to a host
+   - Usage: ping 192.168.1.1
+   - Usage: ping google.com
+   - Sends ICMP echo request packets
+
+3. traceroute / tracepath
+   - Trace the route packets take to a host
+   - Usage: traceroute google.com
+   - Shows each hop between source and destination
+
+4. netstat
+   - Display network connections and statistics
+   - Usage: netstat -tuln (show listening ports)
+   - Usage: netstat -an (show all connections)
+   - Usage: ss -tuln (modern replacement)
+
+5. nmap
+   - Network scanner and port scanner
+   - Usage: nmap 192.168.1.0/24 (scan network)
+   - Usage: nmap -sV 192.168.1.1 (service detection)
+   - Usage: nmap -O 192.168.1.1 (OS detection)
+
+6. dig / nslookup
+   - DNS lookup utility
+   - Usage: dig google.com
+   - Usage: nslookup google.com
+
+7. curl / wget
+   - Download files or test HTTP connections
+   - Usage: curl http://example.com
+   - Usage: wget http://example.com/file.txt
+
+8. arp
+   - Display ARP table (IP to MAC mapping)
+   - Usage: arp -a
+
+9. route / ip route
+   - Display or modify routing table
+   - Usage: route -n
+   - Usage: ip route show
+
+10. tcpdump
+    - Capture network packets
+    - Usage: tcpdump -i eth0
+    - Usage: tcpdump -i eth0 port 80
+
+Date: June 2026

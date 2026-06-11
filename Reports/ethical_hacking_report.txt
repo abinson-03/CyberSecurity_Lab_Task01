@@ -1,0 +1,41 @@
+===========================================
+    ETHICAL HACKING - LAB REPORT
+===========================================
+
+Lab Title: Penetration Testing Basics Lab
+Date: June 2026
+Student: Abinson Babu
+
+Objective:
+To understand the ethical hacking methodology and
+gain practical experience with vulnerability assessment
+and penetration testing tools.
+
+Exercises Performed:
+
+1. Information Gathering
+   - Used WHOIS to find domain registration details
+   - Used dig to analyze DNS records
+   - Discovered subdomains and email addresses
+
+2. Network Scanning
+   - Performed ping sweeps to discover live hosts
+   - Used nmap to scan for open ports and services
+   - Identified operating systems running on targets
+
+3. Vulnerability Assessment
+   - Scanned web applications using Nikto
+   - Identified outdated software versions
+   - Analyzed common misconfigurations
+
+4. Exploitation Basics
+   - Launched Metasploit Framework (msfconsole)
+   - Searched for exploits matching discovered vulnerabilities
+   - Understood the concept of payloads and reverse shells
+
+Conclusion:
+Successfully completed the penetration testing basics lab.
+Learned how to properly scope a penetration test and use
+industry-standard tools to identify and exploit vulnerabilities
+in a controlled, authorized environment.
+===========================================

@@ -1,0 +1,56 @@
+===========================================
+          LINUX - NOTES
+===========================================
+
+Topic: Linux Fundamentals
+
+1. What is Linux?
+   - Open-source operating system based on Unix
+   - Created by Linus Torvalds in 1991
+   - Kernel-based OS with many distributions
+   - Popular distros: Ubuntu, Kali, CentOS, Fedora, Parrot
+
+2. Linux File System Hierarchy
+   /           - Root directory (top of filesystem)
+   /home       - User home directories
+   /etc        - Configuration files
+   /var        - Variable data (logs, databases)
+   /tmp        - Temporary files
+   /bin        - Essential user binaries
+   /sbin       - System binaries
+   /usr        - User programs and data
+   /opt        - Optional software
+   /dev        - Device files
+   /proc       - Process information (virtual filesystem)
+   /boot       - Boot loader files
+
+3. File Permissions
+   - Read (r=4), Write (w=2), Execute (x=1)
+   - Owner, Group, Others
+   - Example: rwxr-xr-- = 754
+   - chmod 755 file.txt (change permissions)
+   - chown user:group file.txt (change ownership)
+
+4. User Management
+   - adduser username    (create new user)
+   - passwd username     (set/change password)
+   - usermod -aG group user (add user to group)
+   - deluser username    (delete user)
+   - su - username       (switch user)
+   - sudo command        (run as superuser)
+
+5. Process Management
+   - ps aux             (list all running processes)
+   - top / htop         (real-time process monitor)
+   - kill PID           (terminate a process)
+   - kill -9 PID        (force kill)
+   - bg / fg            (background/foreground jobs)
+
+6. Package Management (Ubuntu/Debian)
+   - apt update          (update package lists)
+   - apt upgrade         (upgrade installed packages)
+   - apt install pkg     (install a package)
+   - apt remove pkg      (remove a package)
+
+Date: June 2026
+Author: Abinson Babu

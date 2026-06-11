@@ -1,0 +1,60 @@
+===========================================
+   CYBERSECURITY - COMMANDS REFERENCE
+===========================================
+
+--- SCANNING & RECONNAISSANCE ---
+
+1. nmap - Network Mapper
+   nmap 192.168.1.1          - Basic scan
+   nmap -sV 192.168.1.1      - Service version detection
+   nmap -O 192.168.1.1       - OS detection
+   nmap -A 192.168.1.1       - Aggressive scan (all info)
+   nmap -p 1-1000 target     - Scan specific port range
+   nmap -sS target           - SYN stealth scan
+
+2. wireshark - Packet Analyzer (GUI)
+   - Capture and analyze network traffic
+   - Filter by protocol: http, tcp, dns, icmp
+   - Follow TCP streams for full conversations
+
+3. tcpdump - Command-line Packet Capture
+   tcpdump -i eth0            - Capture on interface
+   tcpdump -i eth0 port 80    - Capture HTTP traffic
+   tcpdump -w capture.pcap    - Save to file
+   tcpdump -r capture.pcap    - Read from file
+
+--- FIREWALL & SECURITY ---
+
+4. iptables - Linux Firewall
+   iptables -L                - List current rules
+   iptables -A INPUT -p tcp --dport 22 -j ACCEPT
+   iptables -A INPUT -p tcp --dport 80 -j DROP
+   iptables -F                - Flush all rules
+
+5. ufw - Uncomplicated Firewall (Ubuntu)
+   ufw enable                 - Enable firewall
+   ufw status                 - Check status
+   ufw allow 22               - Allow SSH
+   ufw deny 80                - Block HTTP
+
+--- ENCRYPTION & HASHING ---
+
+6. openssl - Encryption toolkit
+   openssl enc -aes-256-cbc -in file -out file.enc
+   openssl md5 file.txt       - MD5 hash
+   openssl sha256 file.txt    - SHA-256 hash
+
+7. hashcat - Password cracking
+   hashcat -m 0 hash.txt wordlist.txt  - MD5 crack
+
+8. john - John the Ripper
+   john --wordlist=list.txt hash.txt
+
+--- LOG ANALYSIS ---
+
+9. /var/log/auth.log    - Authentication logs
+10. /var/log/syslog     - System logs
+    tail -f /var/log/auth.log - Monitor in real-time
+    grep "Failed" /var/log/auth.log - Find failed logins
+
+Date: June 2026

@@ -1,0 +1,43 @@
+===========================================
+        NETWORKING - NOTES
+===========================================
+
+Topic: Introduction to Computer Networking
+
+1. OSI Model (7 Layers)
+   - Layer 7: Application (HTTP, FTP, DNS)
+   - Layer 6: Presentation (SSL/TLS, Encryption)
+   - Layer 5: Session (NetBIOS, PPTP)
+   - Layer 4: Transport (TCP, UDP)
+   - Layer 3: Network (IP, ICMP, ARP)
+   - Layer 2: Data Link (Ethernet, MAC)
+   - Layer 1: Physical (Cables, Hubs)
+
+2. TCP/IP Model (4 Layers)
+   - Application Layer
+   - Transport Layer
+   - Internet Layer
+   - Network Access Layer
+
+3. IP Addressing
+   - IPv4: 32-bit address (e.g., 192.168.1.1)
+   - IPv6: 128-bit address
+   - Subnet Mask: Divides network and host portions
+   - Default Gateway: Router IP for external communication
+
+4. Common Protocols
+   - HTTP/HTTPS: Web browsing (Port 80/443)
+   - FTP: File Transfer (Port 21)
+   - SSH: Secure Shell (Port 22)
+   - DNS: Domain Name System (Port 53)
+   - DHCP: Dynamic Host Configuration Protocol (Port 67/68)
+   - SMTP: Email sending (Port 25)
+
+5. Network Devices
+   - Router: Connects different networks
+   - Switch: Connects devices within a network
+   - Firewall: Filters incoming/outgoing traffic
+   - Hub: Broadcasts data to all ports
+
+Date: June 2026
+Author: Abinson Babu

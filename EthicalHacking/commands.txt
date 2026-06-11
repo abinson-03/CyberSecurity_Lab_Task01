@@ -1,0 +1,70 @@
+===========================================
+  ETHICAL HACKING - COMMANDS REFERENCE
+===========================================
+
+--- RECONNAISSANCE ---
+
+1. whois - Domain information lookup
+   whois example.com
+
+2. dig - DNS lookup
+   dig example.com
+   dig example.com MX        - Mail server records
+   dig example.com NS        - Name servers
+
+3. theHarvester - Email/subdomain gathering
+   theHarvester -d domain.com -b google
+
+4. Google Dorking
+   site:example.com           - Search within site
+   filetype:pdf               - Find specific file types
+   intitle:"index of"         - Find directory listings
+   inurl:admin                - Find admin pages
+
+--- SCANNING ---
+
+5. nmap - Network/Port Scanner
+   nmap -sS target            - SYN stealth scan
+   nmap -sV target            - Service version scan
+   nmap -A target             - Aggressive scan
+   nmap --script vuln target  - Vulnerability scan
+   nmap -sn 192.168.1.0/24   - Ping sweep (host discovery)
+
+6. nikto - Web Server Scanner
+   nikto -h http://target     - Scan web server
+   nikto -h target -p 8080   - Scan specific port
+
+--- EXPLOITATION ---
+
+7. metasploit - Exploitation Framework
+   msfconsole                 - Start Metasploit
+   search exploit_name        - Search for exploits
+   use exploit/path           - Select an exploit
+   set RHOSTS target          - Set target IP
+   set PAYLOAD payload_name   - Set payload
+   exploit                    - Run the exploit
+
+8. hydra - Password Brute Force
+   hydra -l admin -P wordlist.txt target ssh
+   hydra -l admin -P wordlist.txt target http-post-form
+
+9. sqlmap - SQL Injection Tool
+   sqlmap -u "http://target/page?id=1" --dbs
+   sqlmap -u "url" -D dbname --tables
+
+10. burpsuite - Web App Security Testing (GUI)
+    - Intercept and modify HTTP requests
+    - Spider web applications
+    - Scan for vulnerabilities
+
+--- PASSWORD CRACKING ---
+
+11. john - John the Ripper
+    john --wordlist=rockyou.txt hashes.txt
+    john --show hashes.txt
+
+12. hashcat - Advanced Password Recovery
+    hashcat -m 0 hash.txt wordlist.txt    - MD5
+    hashcat -m 1000 hash.txt wordlist.txt - NTLM
+
+Date: June 2026

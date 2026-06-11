@@ -1,0 +1,58 @@
+===========================================
+    REPORTS - FINAL CONSOLIDATED REPORT
+===========================================
+
+Lab Title: CyberSecurity Lab - Complete Report
+Date: June 2026
+Student: Abinson Babu
+Course: Cyber Security
+
+EXECUTIVE SUMMARY:
+This report consolidates all activities performed
+across the CyberSecurity Lab modules including
+Networking, Linux, CyberSecurity, and Ethical Hacking.
+
+MODULE 1: NETWORKING
+- Learned OSI and TCP/IP models
+- Practiced network diagnostic commands
+- Performed network scanning with nmap
+- Analyzed network traffic with tcpdump
+Status: COMPLETED
+
+MODULE 2: LINUX
+- Installed Linux on Virtual Machine
+- Mastered file system navigation commands
+- Created directory structures and managed files
+- Understood file permissions and ownership
+Status: COMPLETED
+
+MODULE 3: CYBERSECURITY
+- Studied CIA triad principles
+- Configured firewall rules with iptables
+- Practiced encryption with openssl
+- Analyzed system logs for security events
+Status: COMPLETED
+
+MODULE 4: ETHICAL HACKING
+- Understood 5 phases of ethical hacking
+- Performed reconnaissance and scanning
+- Learned exploitation tools (Metasploit)
+- Practiced password cracking techniques
+Status: COMPLETED
+
+SKILLS ACQUIRED:
+- Linux command-line proficiency
+- Network analysis and troubleshooting
+- Security tool usage (nmap, wireshark, metasploit)
+- Firewall configuration and management
+- Encryption and hashing fundamentals
+- Vulnerability assessment basics
+
+CONCLUSION:
+All four modules of the CyberSecurity Lab have been
+successfully completed. The hands-on exercises provided
+practical experience with essential security tools and
+concepts that form the foundation for advanced
+cybersecurity studies and certifications.
+
+===========================================

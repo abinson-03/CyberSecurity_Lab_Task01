@@ -1,0 +1,53 @@
+===========================================
+       CYBERSECURITY - NOTES
+===========================================
+
+Topic: Introduction to Cyber Security
+
+1. What is Cyber Security?
+   - Practice of protecting systems, networks, and
+     programs from digital attacks
+   - Includes information security, network security,
+     application security, and operational security
+
+2. CIA Triad
+   - Confidentiality: Ensuring data is accessible only
+     to authorized users (encryption, access control)
+   - Integrity: Ensuring data is accurate and unaltered
+     (hashing, checksums, digital signatures)
+   - Availability: Ensuring systems and data are
+     accessible when needed (redundancy, backups)
+
+3. Types of Cyber Attacks
+   - Malware: Viruses, Worms, Trojans, Ransomware
+   - Phishing: Fake emails/websites to steal credentials
+   - Man-in-the-Middle (MitM): Intercepting communication
+   - DDoS: Overwhelming a server with traffic
+   - SQL Injection: Injecting malicious SQL queries
+   - Cross-Site Scripting (XSS): Injecting scripts into web pages
+   - Brute Force: Trying all possible passwords
+   - Social Engineering: Manipulating people for info
+
+4. Security Measures
+   - Firewalls: Filter network traffic
+   - IDS/IPS: Intrusion Detection/Prevention Systems
+   - Antivirus/Antimalware software
+   - Encryption: AES, RSA, SSL/TLS
+   - Multi-Factor Authentication (MFA)
+   - Regular software updates and patching
+   - Security awareness training
+
+5. Cryptography Basics
+   - Symmetric Encryption: Same key for encrypt/decrypt (AES)
+   - Asymmetric Encryption: Public/Private key pair (RSA)
+   - Hashing: One-way function (MD5, SHA-256)
+   - Digital Signatures: Verify authenticity
+
+6. Common Security Frameworks
+   - NIST Cybersecurity Framework
+   - ISO 27001
+   - OWASP Top 10
+   - CIS Controls
+
+Date: June 2026
+Author: Abinson Babu

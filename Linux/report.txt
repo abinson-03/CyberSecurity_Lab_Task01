@@ -1,0 +1,50 @@
+===========================================
+          LINUX - LAB REPORT
+===========================================
+
+Lab Title: Linux Basics Lab
+Date: June 2026
+Student: Abinson Babu
+
+Objective:
+To learn and practice essential Linux commands
+including navigation, file management, and system info.
+
+Exercises Performed:
+
+1. Navigation Commands
+   - Used pwd to display current directory: /home/user
+   - Used ls -la to list all files including hidden
+   - Navigated using cd to /etc, /var, /home
+   - Used cd .. to go back to parent directory
+
+2. Directory Operations
+   - Created CyberSecurity_Lab directory using mkdir
+   - Created subdirectories: Networking, Linux,
+     CyberSecurity, EthicalHacking, Reports
+   - Verified structure using tree command
+
+3. File Operations
+   - Created files using touch command
+   - Added content using echo and cat
+   - Copied files using cp command
+   - Moved files using mv command
+   - Renamed files using mv command
+
+4. File Permissions
+   - Viewed permissions using ls -l
+   - Changed permissions using chmod 755
+   - Understood rwx notation (read/write/execute)
+
+5. System Information
+   - Used uname -a for kernel info
+   - Used whoami for current user
+   - Used df -h for disk space
+   - Used free -h for memory info
+
+Conclusion:
+Successfully completed all Linux basic exercises.
+Gained hands-on experience with essential Linux
+commands for file management and system navigation.
+
+===========================================
